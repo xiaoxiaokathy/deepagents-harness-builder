@@ -1,0 +1,3 @@
+{
+  "lookup_order": "Look up one Acme order by id. Call this before answering any question about an order's status, contents or total. Args: order_id — exactly as 'ORD-' followed by digits, e.g. 'ORD-12345'; strip '#' and spaces."
+}
