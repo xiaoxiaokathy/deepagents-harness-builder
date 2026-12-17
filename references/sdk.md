@@ -2,16 +2,19 @@
 
 ## Install
 
-Read `installation.json` beside this file for the version these references
-match. Pin `deepagents` in the application's dependencies and commit the lock
-file. Install only the provider packages the developer uses:
+Check first: `python -c "import deepagents; print(deepagents.__version__)"`.
+
+- Already installed: use that version and do not upgrade it without asking.
+- Missing: install into the application's virtualenv (Python 3.11+), pin it in
+  the application's dependencies, and add only the provider packages the
+  developer uses. These references match 0.7.49 ([installation.json](installation.json)):
 
 ```bash
 pip install "deepagents==0.7.49" langchain-openai   # Anthropic support is included
 ```
 
-Requires Python 3.11+. Do not upgrade an existing application's version
-without asking.
+If a newer version is installed or required, confirm the APIs you use against
+the installed source ([The installed package](installed-package.md)).
 
 ## Create the agent once
 

@@ -5,9 +5,11 @@ description: Build or adapt Python agents and harnesses on the installed LangCha
 
 # Build agents on Deep Agents
 
-Help build the agent while Deep Agents owns the agent loop. `deepagents` is
-installed in the application's environment; its online docs may not be
-reachable. Preserve the developer's chosen model, framework and deployment target.
+Help build the agent while Deep Agents owns the agent loop. Install `deepagents`
+into the application's environment first if it is missing (see
+[SDK integration](references/sdk.md)); its online docs may not be reachable, so
+the installed source is the reference. Preserve the developer's chosen model,
+framework and deployment target.
 
 ## Choose the track
 
